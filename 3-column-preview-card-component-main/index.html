@@ -23,7 +23,7 @@
       height: 100vh;
     }
     .main-container{
-      height: 80vh;
+      height: 400px;
       width: 75vh;
       display: flex;
       flex-direction: row;
@@ -32,7 +32,7 @@
       width: 70px;
     }
     .common{
-      height: 80vh;
+      height: 100%;
       width: 25vh;
       padding: 25px;
       color: hsla(0, 0%, 100%, 0.75);
@@ -88,26 +88,38 @@
     button{
       border: 0px;
     }
+    /* #id{
+        margin-bottom: 20px;
+        background-color: antiquewhite;
+    } */
+    #ud{
+      position: relative;
+      top: 18px;
+    }
+    #class{
+      position: relative;
+      top: 18px;
+    }
   </style>
 <body>
     <div class="main-container">
       <div class="normal common">
         <img src="./images/icon-suvs.svg" alt="Normal">
         <h1>SEDANS</h1>
-        <p>Choose a SEDAN for its affordability and its excellent fuel economy. Ideal for cruising through the city or on your next road trip.</p>
-        <button class="learn sedanlearn">Learn more</button>
+        <p id="id">Choose a SEDAN for its affordability and its excellent fuel economy. Ideal for cruising through the city or on your next road trip.</p>
+        <button id="ui" class="learn sedanlearn">Learn more</button>
       </div>
       <div class="deluxe common">
         <img src="./images/icon-suvs.svg" alt="Deluxe">
         <h1>SUVS</h1>
-        <p>Take an SUV for its spacious interior, power, and versatility. Perfect for your next family vacation and off-road adventures.</p>
-        <button class="learn suvlearn">Learn more</button>
+        <p id="id">Take an SUV for its spacious interior, power, and versatility. Perfect for your next family vacation and off-road adventures.</p>
+        <button id="ud" class="learn suvlearn">Learn more</button>
       </div>
       <div class="luxury common">
         <img src="./images/icon-luxury.svg" alt="Luxury">
         <h1>LUXURY</h1>
-        <p>Cruise in the best car brands without the bloated prices. Enjoy the enhanced comfort of a luxury rental and arrive in style.</p>
-        <button class="learn luxurylearn">Learn more</button>
+        <p id="id">Cruise in the best car brands without the bloated prices. Enjoy the enhanced comfort of a luxury rental and arrive in style.</p>
+        <button id="class" class="learn luxurylearn">Learn more</button>
       </div>
     </div>
 </body>
